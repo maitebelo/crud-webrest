@@ -10,7 +10,7 @@
 - JUnit 5
 - MockMvc
 
-## 🚀 Como Executar
+## Como Executar
 
 ### Executar a Aplicação
 mvn spring-boot:run
@@ -18,7 +18,7 @@ mvn spring-boot:run
 # Executar todos os testes
 mvn test
 
-**## 📡 Endpoints Disponíveis**
+**## Endpoints Disponíveis**
 
 ### Funcionários (JPA + H2)
 - `GET /api/funcionarios` - Lista todos os funcionários
